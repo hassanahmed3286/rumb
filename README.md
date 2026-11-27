@@ -57,3 +57,10 @@ rumb takes its colours from the current Omarchy theme and follows it when it cha
 - Design changes are not accepted, only proposals: open an issue with before/after screenshots.
 
 [MIT](LICENSE)
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/rumb**](https://github.com/HANCORE-linux/rumb), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the MIT License — see `LICENSE`. The full original commit history is kept.
